@@ -28,7 +28,7 @@
 
 ## 安装
 
-先安装 [AgentReceipt](https://github.com/ty1972873004/agentreceipt)（本插件依赖 npm 包 `agentreceipt@^0.2.0`），然后：
+先安装 [AgentReceipt](https://github.com/ty1972873004/agentreceipt)（本插件依赖 npm 包 `agentreceipt@^0.3.0`），然后：
 
 ```bash
 dsh plugin --profile web add dsh-agentreceipt
