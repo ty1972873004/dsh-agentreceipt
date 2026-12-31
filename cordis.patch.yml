@@ -1,0 +1,4 @@
+# dsh-agentreceipt: mount the AgentReceipt plugin into the profile stack
+- insert:
+    - id: agentreceipt
+      name: 'dsh-agentreceipt'
